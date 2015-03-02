@@ -1,0 +1,3 @@
+Construcción En Acero
+
+Construcción en acero es aquella construcción en que la mayoría de los elementos simples compuestos que forman la parte estructural son de acero En el caso en que los elementos de acero se formen en elementos que aguantan eminentemente las solicitaciones de tracción de una estructura al paso que el hormigón ( específico ) toma las solicitaciones de compresión la construcción es de hormigón específico reforzado. El material de esta manera logrado se vende como Chapa Laminada en Frío Cruda, prosigue un proceso de recocido y tibio para ir al mercado como Chapa Laminada en Construcción con Acero Ligero Manual de Procedimiento Frío Recocida.
