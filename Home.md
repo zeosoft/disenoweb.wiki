@@ -2,14 +2,14 @@ Motivación y técnicas para el desarrollo de páginas Web
 
 La meta principal de todo sitio Internet es maximizar el número de visitas. Esta meta se mantiene sin importar la naturaleza del sitio, aún cuando se cree que el objetivo del sitio es otro. Por ejemplo, un sitio web de algún banco está interesado en maximizar su número de visitas pues así puede reducir costos implicados con la atención de los clientes por medio de cajeros humanos. Otro ejemplo clásico, son los sitios de compras por Internet, a mayor el número de visitantes, mayor la probabilidad de compra, por lo tanto, mayor venta. Así, aunque un sitio pertenezca a cualquier organización o negocio, la meta principal del sitio será aumentar el número de visitas en el contexto de los objetivos organizacionales u empresariales.
 
-El factor psicológico entonces es muy importante para cumplir este objetivo. Por ejemplo sitios cargados de gráficos que hacen más lenta la descarga de la página pueden estresar considerablemente la tolerancia a la espera del visitante. Entonces, será de suma importancia la liviandad del diseño, el color del texto, el color del fondo, el número de enlaces [2], la facilidad de búsqueda, etc.
+El factor psicológico entonces es muy importante para cumplir este objetivo. Por ejemplo sitios cargados de gráficos que hacen más lenta la descarga de la página pueden estresar considerablemente la tolerancia a la espera del visitante. Entonces, será de suma importancia la liviandad del diseño, el color del texto, el color del fondo, el número de enlaces, la facilidad de búsqueda, etc.
 
 Dicho de otra manera, un buen diseño cumple las siguientes tres reglas:
 
 El diseño satisface a los usuarios o visitantes, pero estos son atraídos hacia el contenido.
-Los visitantes pueden navegar por el sitio vían una navegación intuitiva.
+Los visitantes pueden navegar por el sitio vía una navegación intuitiva.
 Los visitantes reconocen cada página como perteneciente al sitio.
-Aparecen, entonces, en el esquema de diseño de sitios Web los conceptos de usabilidad y accesibilidad, los cuales han sido postergados por empresas que únicamente se interesan por un “gran” diseño gráfico que no cumple con las reglas anteriores. La accesibilidad, es una optimización tecnológica que permite un uso más amplio de la tecnología. En sitios Web esta ha demostrado con el tiempo ser una optimización de la inclusión en motores de búsqueda.
+Aparecen, entonces, en el esquema de [Diseño de páginas web](corporativolink.com/blog/9/Diseno-de-paginas-web-en-Veracruz) los conceptos de usabilidad y accesibilidad, los cuales han sido postergados por empresas que únicamente se interesan por un “gran” diseño gráfico que no cumple con las reglas anteriores. La accesibilidad, es una optimización tecnológica que permite un uso más amplio de la tecnología. En sitios Web esta ha demostrado con el tiempo ser una optimización de la inclusión en motores de búsqueda.
 
 El sitio debe además solucionar los inconvenientes del visitante, así sean estos inconvenientes una necesidad de información, un fin de adquiere, etcétera Por este motivo, un lugar Web no ha de ser un capricho mercadotécnico solamente: “todos tienen un lugar, entonces nosotros también”.
 
