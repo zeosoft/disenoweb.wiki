@@ -9,7 +9,7 @@ Dicho de otra manera, un buen diseño cumple las siguientes tres reglas:
 El diseño satisface a los usuarios o visitantes, pero estos son atraídos hacia el contenido.
 Los visitantes pueden navegar por el sitio vía una navegación intuitiva.
 Los visitantes reconocen cada página como perteneciente al sitio.
-Aparecen, entonces, en el esquema de [Diseño de páginas web](corporativolink.com/blog/9/Diseno-de-paginas-web-en-Veracruz) los conceptos de usabilidad y accesibilidad, los cuales han sido postergados por empresas que únicamente se interesan por un “gran” diseño gráfico que no cumple con las reglas anteriores. La accesibilidad, es una optimización tecnológica que permite un uso más amplio de la tecnología. En sitios Web esta ha demostrado con el tiempo ser una optimización de la inclusión en motores de búsqueda.
+Aparecen, entonces, en el esquema de [Diseño de páginas web](http://corporativolink.com/blog/9/Diseno-de-paginas-web-en-Veracruz/) los conceptos de usabilidad y accesibilidad, los cuales han sido postergados por empresas que únicamente se interesan por un “gran” diseño gráfico que no cumple con las reglas anteriores. La accesibilidad, es una optimización tecnológica que permite un uso más amplio de la tecnología. En sitios Web esta ha demostrado con el tiempo ser una optimización de la inclusión en motores de búsqueda.
 
 El sitio debe además solucionar los inconvenientes del visitante, así sean estos inconvenientes una necesidad de información, un fin de adquiere, etcétera Por este motivo, un lugar Web no ha de ser un capricho mercadotécnico solamente: “todos tienen un lugar, entonces nosotros también”.
 
